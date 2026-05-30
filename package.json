@@ -1,0 +1,7 @@
+{
+  "name": "cc26-template",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
